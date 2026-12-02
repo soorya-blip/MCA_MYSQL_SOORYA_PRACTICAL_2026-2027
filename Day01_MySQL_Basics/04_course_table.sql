@@ -2,8 +2,8 @@
 --------------------------------------------------
 Course       : MySQL Practical
 Session      : Day 01 - MySQL Basics
-Topic        : Student table Creation
-Purpose      : Creates a table named student
+Topic        : course table Creation
+Purpose      : Creates a table named course
 Constraints used:
 1. PRIMARY KEY
 2. AUTO_INCREMENT
