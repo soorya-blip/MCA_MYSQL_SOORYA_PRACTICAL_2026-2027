@@ -1,2 +1,8 @@
-# MCA_MYSQL_SOORYA_PRACTICAL_2026-2027
-Daily MySQL practical exercises, SQL solutions, database design and learning evidence
+# MCA\_MYSQL\_SOORYA\_PRACTICAL\_2026-2027
+
+NAME:SOORYA SUKUMARAN
+
+REG\_NO:26PMC152
+
+MCA
+
