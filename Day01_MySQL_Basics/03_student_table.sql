@@ -1,3 +1,20 @@
+/*
+--------------------------------------------------
+Course       : MySQL Practical
+Session      : Day 01 - MySQL Basics
+Topic        : Student table Creation
+Purpose      : Creates a table named student
+Constraints used:
+1. PRIMARY KEY
+2. AUTO_INCREMENT
+3. NOT NULL
+4. UNIQUE
+5. CHECK
+6. FOREIGN KEY
+Author       : Soorya Sukumaran
+Date         : 02-12-2026
+--------------------------------------------------
+*/
 CREATE TABLE student
 (
     student_id INT PRIMARY KEY AUTO_INCREMENT,
