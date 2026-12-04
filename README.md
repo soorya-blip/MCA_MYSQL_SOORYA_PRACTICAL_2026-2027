@@ -1,15 +1,31 @@
-<<<<<<< HEAD
-# MCA\_MYSQL\_SOORYA\_PRACTICAL\_2026-2027
+# MCA MySQL Practical Repository
 
-NAME:SOORYA SUKUMARAN
+## Student Information
 
-REG\_NO:26PMC152
+- Name:Soorya Sukumaran
+- Register Number:26PMC512
+- Programme: MCA
+- Academic Year: 2026-2027
 
-MCA
+## Objective
 
-=======
-# MCA_MYSQL_SOORYA_PRACTICAL_2026-2027
-NAME: SOORYA SUKUMARAN
-REG_NO:26PMC152
-MCA
->>>>>>> 8b2ff878ab289568ba76bf8bb9d44febc4ef7a9a
+This repository documents my daily learning
+and practical exercises in MySQL.
+
+## Topics Covered
+
+| Session | Topic | Status |
+|---------|-------|--------|
+| Day 01 | MySQL Basics and Constraints | Completed |
+| Day 02 | DML Commands | Pending |
+| Day 03 | SELECT Queries | Pending |
+| Day 04 | SQL Operators | Pending |
+| Day 05 | Aggregate Functions | Pending |
+
+## Learning Evidence
+
+All practical exercises are maintained as SQL
+files with descriptions and comments.
+
+The Git commit history provides evidence
+of my continuous learning and progress.
