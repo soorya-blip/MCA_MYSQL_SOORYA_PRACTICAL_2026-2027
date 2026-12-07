@@ -8,6 +8,7 @@ Author       : Soorya Sukumaran
 Date         : 02-12-2026
 --------------------------------------------------
 */
+SELECT version();
 CREATE DATABASE college_db;
 SHOW DATABASES;
 USE college_db;
