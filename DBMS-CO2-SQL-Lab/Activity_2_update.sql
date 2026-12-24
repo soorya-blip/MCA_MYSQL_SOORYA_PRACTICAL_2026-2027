@@ -1,3 +1,13 @@
+/*
+--------------------------------------------------
+Course       : MySQL Practical
+Session      : CO2 - Table Creation
+Topic        : College Training and Placement Management System
+Purpose      : updating tables required for CO2
+Author       : Soorya Sukumaran
+Date         : 14-12-2026
+--------------------------------------------------
+
 #Change the city of a student
 UPDATE Students
 SET City = 'Kochi'

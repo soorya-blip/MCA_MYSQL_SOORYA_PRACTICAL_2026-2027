@@ -1,3 +1,15 @@
+/*
+--------------------------------------------------
+Course       : MySQL Practical
+Session      : CO2 - Table Creation
+Topic        : College Training and Placement Management System
+Purpose      : deleting
+Author       : Soorya Sukumaran
+Date         : 24-12-2026
+--------------------------------------------------
+*/
+
+
 #Delete a registration using RegistrationID
 DELETE FROM Registrations
 WHERE RegistrationID = 310;
