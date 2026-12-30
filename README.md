@@ -3,7 +3,7 @@
 ## Student Information
 
 - Name:Soorya Sukumaran
-- Register Number:26PMC512
+- Register Number:26PMC152
 - Programme: MCA
 - Academic Year: 2026-2027
 
